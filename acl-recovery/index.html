@@ -25,32 +25,7 @@
 
   <link rel="stylesheet" href="../css/styles.min.css?v=42">
 
-  <style>
-    h1.page-title {
-      white-space: nowrap;
-      font-size: clamp(0.92rem, 0.915rem + 3.7vw, 4.25rem);
-    }
-    .page-cta {
-      display: flex;
-      justify-content: center;
-      margin-top: clamp(1.75rem, 1.2rem + 1.6vw, 2.6rem);
-    }
-    .page-cta .btn {
-      flex: none;
-      max-width: 100%;
-      white-space: normal;
-      text-align: center;
-      justify-content: center;
-    }
-    @media (max-width: 420px) {
-      .page-cta .btn { padding-inline: 1.15rem; }
-    }
-    #site-footer .footer-bottom {
-      margin-top: 0;
-      border-top: 0;
-      padding-top: 0;
-    }
-  </style>
+
 
   <script type="application/ld+json">
   [
@@ -87,7 +62,7 @@
         <img src="../images/kneehab-logo.webp" alt="KneeHab Academy" class="logo-img" width="320" height="79">
       </a>
 
-      <a class="btn btn-outline-volt header-cta" href="https://kneehabacademy.com/free-evaluation-9660-5183">Book a Call</a>
+      <a class="btn btn-outline-volt header-cta" href="https://quiz.kneehabacademy.com/">Book a Call</a>
 
       <nav id="primary-nav" aria-label="Primary">
         <button id="nav-close" class="nav-close" aria-label="Close menu">&#10005;</button>
@@ -102,12 +77,27 @@
     </div>
   </header>
 
+
   <main id="main">
 
-    <section id="acl-recovery" class="section section-darker" aria-labelledby="acl-recovery-title">
+    <!-- ============ HERO ============ -->
+    <section id="acl-recovery-hero" class="section section-dark" aria-labelledby="acl-recovery-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container page-hero-inner reveal">
+        <p class="eyebrow eyebrow-pill"><span class="eyebrow-dot"></span>Proof</p>
+        <h1 id="acl-recovery-title" class="display-2xl">ACL <span class="volt">Recovery</span></h1>
+        <p class="lede">From professional athletes to active adults, these stories represent what's possible when preparation meets consistency.</p>
+        <a class="btn btn-volt btn-lg btn-arrow" href="https://kneehabacademy.com/free-evaluation-9660-5183">Book Your Free Strategy Call<svg class="btn-arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </section>
+
+    <!-- ============ STORIES ============ -->
+    <section id="acl-recovery-stories" class="section section-darker" aria-labelledby="acl-recovery-stories-title">
       <div class="container">
         <div class="carousel-head reveal">
-          <h1 id="acl-recovery-title" class="display-xl page-title">ACL <span class="volt">Recovery</span></h1>
+          <div>
+            <h2 id="acl-recovery-stories-title" class="display-xl">Real <span class="volt">Results</span></h2>
+          </div>
           <div class="carousel-nav">
             <button class="carousel-btn" type="button" data-dir="prev" aria-label="Previous ACL Recovery videos">&lsaquo;</button>
             <button class="carousel-btn" type="button" data-dir="next" aria-label="Next ACL Recovery videos">&rsaquo;</button>
@@ -295,15 +285,50 @@
             <figcaption title="Kotaro - Running, Jumping, &amp; Landing Pain Free">Kotaro - Running, Jumping, &amp; Landing Pain Free</figcaption>
           </figure>
           </div></div>
-        <div class="page-cta">
-          <a class="btn btn-volt btn-lg" href="https://kneehabacademy.com/free-evaluation-9660-5183">Book Your Free Strategy Call</a>
+      </div>
+    </section>
+
+    <!-- ============ START YOUR STORY, FINAL CTA ============ -->
+    <section id="start" class="final-cta" aria-labelledby="start-title">
+      <div class="container final-inner reveal">
+        <p class="eyebrow eyebrow-ink"><span class="eyebrow-dot"></span>Start Your Story</p>
+        <h2 id="start-title" class="display-2xl ink">Your Comeback<br>Is Next.</h2>
+        <div class="final-body">
+          <p>The 2,600 people that we've helped have already rewritten what their knees are capable of. You could be the next story on this page.</p>
         </div>
+        <a class="btn btn-ink btn-lg btn-arrow" href="https://kneehabacademy.com/free-evaluation-9660-5183">Book Your Free Strategy Call<svg class="btn-arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
     </section>
 
   </main>
 
   <footer id="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="../index.html" class="logo" aria-label="KneeHab home">
+          <img src="../images/kneehab-logo.webp" alt="KneeHab Academy" class="logo-img" width="320" height="79">
+        </a>
+        <a class="btn btn-volt btn-arrow" href="https://quiz.kneehabacademy.com">Take The Free Knee Assessment<svg class="btn-arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <p class="display-xl volt" style="margin:1.2rem 0 0; font-size:clamp(1.5rem, 1rem + 2vw, 2.4rem);">Adversity is Opportunity.</p>
+      </div>
+
+      <nav class="footer-col" aria-label="Footer">
+        <div class="footer-meta-label">Explore</div>
+        <a href="../index.html#results">Real Results</a>
+        <a href="../coaching/index.html">Coaching &amp; Our Method</a>
+        <a href="../bands/index.html">Bands</a>
+        <a href="../merch/index.html">Merch</a>
+        <a href="../testimonials/index.html">Testimonials</a>
+        <a href="../index.html#faq">FAQ</a>
+      </nav>
+
+      <div class="footer-col">
+        <div class="footer-meta-label">Connect</div>
+        <a href="https://www.instagram.com/aclwonders?utm_source=ig_web_button_share_sheet&amp;igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.youtube.com/@ACLwonders" target="_blank" rel="noopener">YouTube</a>
+        <a href="mailto:support@kneehabacademy.com">Email</a>
+      </div>
+    </div>
     <div class="container footer-bottom">
       <span>&copy; 2026 KneeHab. All rights reserved.</span>
       <span class="footer-disclaimer">Coaching and education — not a substitute for individualized medical care.</span>
