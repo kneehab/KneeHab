@@ -6,3 +6,8 @@ package-lock.json
 wrangler.jsonc
 .gitignore
 .wrangler
+partials
+prompts
+CLAUDE.md
+README.md
+CLIENT-INTAKE.md

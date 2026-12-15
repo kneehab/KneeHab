@@ -1,0 +1,19 @@
+{
+  "name": "kneehab",
+  "compatibility_date": "2026-07-14",
+  "compatibility_flags": ["nodejs_compat"],
+  // Serve the repo folder as static files. .assetsignore keeps source,
+  // build scripts, notes and this file out of what visitors can load.
+  "assets": {
+    "directory": "."
+  },
+  // Live site. Only pushes to main deploy here.
+  "routes": [
+    { "pattern": "home.kneehabacademy.com", "custom_domain": true }
+  ],
+  // Keep the workers.dev address and per-branch preview links (the dev site).
+  "workers_dev": true,
+  "preview_urls": true,
+  // Required by Cloudflare's preview builds for branches other than main.
+  "previews": {}
+}
