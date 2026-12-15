@@ -1,0 +1,20 @@
+/* Booked-lead proof pages only (/acl-recovery-N/, /knee-pain-relief-N/,
+   /knee-injury-recovery-N/). Loaded by those nine pages after the shared
+   stylesheet, so no other page changes: a shorter hero so the first video
+   shows on the first phone screen, and captions large enough to read. */
+.proof-page .proof-hero { padding-bottom: clamp(0.75rem, 0.4rem + 1.5vw, 2rem); }
+.proof-page .proof-hero .eyebrow-pill { margin-bottom: 0.75rem; }
+.proof-page .proof-hero .lede { margin-top: 0.6rem; margin-bottom: 0; }
+.proof-page .proof-stories { padding-top: clamp(1rem, 0.6rem + 1.5vw, 2.25rem); }
+.proof-page .carousel-head { margin-bottom: 1rem; }
+.proof-page .vid-card figcaption {
+  font-family: var(--font-body); font-size: 0.95rem; font-weight: 600; line-height: 1.35;
+  text-transform: none; letter-spacing: 0; color: var(--bone);
+}
+.proof-booklink {
+  display: inline-flex; align-items: center; min-height: 44px; padding-inline: 0.25rem;
+  font-weight: 700; color: var(--ink);
+  text-decoration: underline; text-underline-offset: 0.2em; text-decoration-thickness: 1px;
+}
+.proof-booklink:hover { text-decoration-thickness: 2px; }
+.proof-booklink:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 4px; }
