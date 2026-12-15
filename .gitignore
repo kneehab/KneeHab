@@ -10,6 +10,8 @@ node_modules/
 videos/*
 # ...except the bands hero video, which ships with the repo
 !videos/bands-hero.mp4
+# ...and testimonial videos added from the Testimonial Library (web MP4s, each under 25 MB)
+!videos/testimonials/
 
 # Wrangler local state (R2/KV/D1 caches) — never commit
 .wrangler/
