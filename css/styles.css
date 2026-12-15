@@ -236,9 +236,10 @@ h3 {
 .nav-open span { width: 26px; height: 2px; background: var(--bone); display: block; }
 .nav-close { display: none; background: none; border: 0; cursor: pointer; }
 
-/* Outline CTA — far right, pill-shaped (pill within a pill) */
+/* Filled CTA — far right, pill-shaped (pill within a pill), with a blue glow
+   so it is the most prominent thing in the header */
 .header-cta { justify-self: end; }
-.btn.header-cta { border-radius: 100px; }
+.btn.header-cta { border-radius: 100px; box-shadow: 0 6px 22px -6px rgba(79,107,255,0.85); }
 
 /* Menu dropdown — anchored under the toggle (top-left) */
 #primary-nav {
