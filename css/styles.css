@@ -239,7 +239,10 @@ h3 {
 /* Filled CTA — far right, pill-shaped (pill within a pill), with a blue glow
    so it is the most prominent thing in the header */
 .header-cta { justify-self: end; }
-.btn.header-cta { border-radius: 100px; box-shadow: 0 6px 22px -6px rgba(79,107,255,0.85); }
+.btn.header-cta {
+  padding: 0.7rem 1.25rem; font-size: 0.8rem; white-space: nowrap;
+  border-radius: 100px; box-shadow: 0 4px 16px -6px rgba(79,107,255,0.85);
+}
 
 /* Menu dropdown — anchored under the toggle (top-left) */
 #primary-nav {
@@ -1444,7 +1447,11 @@ h3 {
   .nav-open { padding: 6px; }
   .nav-open span { width: 22px; }
   .logo-img { height: 24px; }
-  .header-cta { padding: 0.6rem 0.85rem; font-size: 0.62rem; letter-spacing: 0.03em; }
+  .btn.header-cta { padding: 0.65rem 0.7rem; font-size: 0.6rem; letter-spacing: 0.03em; min-height: 40px; }
+}
+/* Smallest phones: tighter CTA so it stays on one line inside the bar */
+@media (max-width: 360px) {
+  .btn.header-cta { padding-inline: 0.5rem; font-size: 0.56rem; letter-spacing: 0.02em; }
 }
 @keyframes navItemIn {
   from { opacity: 0; transform: translateY(14px); }
